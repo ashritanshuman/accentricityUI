@@ -1,4 +1,4 @@
-# accentricityUI
+# accentricityUI (beta)
 
 Free, open-source UI component and website template library built with Next.js 15 App Router, React 19, TypeScript, and Tailwind CSS v4.
 
